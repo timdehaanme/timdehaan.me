@@ -226,6 +226,30 @@ a.card:hover,.card:hover{border-color:#aaa698;color:inherit}
 .module-label{margin:0 0 6px;font:12px/1.5 var(--font-interface);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .module-title{margin:0 0 8px;font-family:var(--font-editorial);font-size:24px;line-height:1.2;color:var(--ink)}
 .module-subtitle{margin:0;font-size:17px;line-height:1.55;color:var(--body)}
+/* ---------- Empty Seat Scorecard ---------- */
+.sc-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.sc-q{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--rule)}
+.sc-num{font:14px/1.4 var(--font-interface);color:var(--muted);font-variant-numeric:tabular-nums}
+.sc-text{font-size:19px;line-height:1.5;color:var(--body)}
+.sc-choices{display:flex;gap:8px}
+.sc-choices label{position:relative;cursor:pointer}
+.sc-choices input{position:absolute;opacity:0;width:1px;height:1px}
+.sc-choices span{display:inline-flex;align-items:center;justify-content:center;min-width:64px;min-height:40px;padding:8px 16px;border:1px solid var(--control-rule);border-radius:3px;font:15px/1.2 var(--font-interface);color:var(--ink);background:#fff;transition:background .15s,border-color .15s}
+.sc-choices label:hover span{border-color:var(--ink)}
+.sc-choices input:checked + span{background:var(--ink);border-color:var(--ink);color:#fff}
+.sc-choices input:focus-visible + span{outline:2px solid var(--ink);outline-offset:3px}
+.sc-progress{margin:14px 0 0;font:14px/1.5 var(--font-interface);color:var(--muted)}
+.sc-score{margin:0 0 10px;font:12px/1.5 var(--font-interface);letter-spacing:1.3px;text-transform:uppercase;color:var(--muted)}
+.sc-result .text-cta{display:inline-block}
+.sc-restart{margin:22px 0 0}
+.sc-restart button{padding:0;border:0;border-bottom:1px solid var(--link-rule);background:none;font:14px/1.5 var(--font-interface);color:var(--muted);cursor:pointer}
+.sc-restart button:hover{color:var(--ink)}
+@media (max-width:620px){
+  .sc-q{grid-template-columns:28px minmax(0,1fr)}
+  .sc-choices{grid-column:2}
+  .sc-text{font-size:18px}
+}
+
 /* ---------- Homepage sections ---------- */
 .hero-sub{max-width:640px;margin:0 auto;font-size:20px;line-height:1.6;color:var(--text-2);text-wrap:pretty}
 .proof-line{margin:20px auto 0;font:12px/1.7 var(--font-interface);letter-spacing:1.3px;text-transform:uppercase;color:var(--muted)}
