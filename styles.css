@@ -47,6 +47,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .site-nav .book-nav-link{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:5px 14px;border:1px solid #141414;background:#141414;color:#fff;text-decoration:none}
 .site-nav .book-nav-link:hover{background:#383838;border-color:#383838;color:#fff}
 .mobile-site-home,.menu-toggle{display:none}
+/* Longer nav labels: let the bar run a little wider than the text column on desktop */
+@media (min-width:960px){
+  .journal-page > .site-nav{margin-left:calc(50% - 440px);margin-right:calc(50% - 440px)}
+  .wide-page .journal-page > .site-nav{max-width:880px;margin-left:auto;margin-right:auto}
+}
 
 /* ---------- Home (minimal intro, vertically centred) ---------- */
 body.home{--ink:#141414;--body:#242424;--muted:#606060}
